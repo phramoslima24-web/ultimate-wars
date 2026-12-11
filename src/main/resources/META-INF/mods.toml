@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="narutoninjawars"
+version="1.0.0"
+displayName="Naruto Ninja Wars"
+description='''Addon independente de guerras ninja para o Narutoto: cinco grandes vilas, ranks, Kages, exércitos, invasões, missões e diplomacia.'''
+
+[[dependencies.narutoninjawars]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.narutoninjawars]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.narutoninjawars]]
+    modId="narutoto"
+    mandatory=false
+    versionRange="[0.4.1,)"
+    ordering="AFTER"
+    side="BOTH"
